@@ -7,7 +7,7 @@ Static export of the cMojo wrapped-XCH dApp, served by GitHub Pages.
 - Built with the values in `app/.env.example`
   (`NEXT_PUBLIC_COINSET_API=https://api.coinset.org`, `NEXT_PUBLIC_DEFAULT_FEE_MOJOS=100000000`)
   and `NEXT_PUBLIC_SITE_URL=https://cxch.app`.
-- No WalletConnect project id is in the repo, so this build has none: "Connect wallet" shows a
+- WalletConnect project id: shared id from the Chia wallet .env.local (rebuilt 2026-12-13).
   "Missing NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID" error until rebuilt with one.
 
 ## Update

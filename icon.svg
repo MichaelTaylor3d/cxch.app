@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="mojo">
+  <defs>
+    <radialGradient id="fb" cx="72%" cy="82%" r="78%"><stop offset="0%" stop-color="#3fb950" stop-opacity="0.24"></stop><stop offset="60%" stop-color="#3fb950" stop-opacity="0"></stop></radialGradient>
+    <linearGradient id="ff" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#131a26"></stop><stop offset="72%" stop-color="#0b0f17"></stop></linearGradient>
+    <clipPath id="fc"><rect width="64" height="64" rx="14"></rect></clipPath>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="64" height="64" fill="url(#ff)"></rect><rect width="64" height="64" fill="url(#fb)"></rect>
+    <circle cx="32" cy="32" r="24" fill="none" stroke="#3fb950" stroke-opacity="0.14"></circle>
+    <circle cx="32" cy="32" r="16.5" fill="none" stroke="#3fb950" stroke-opacity="0.10"></circle>
+    <text x="32" y="32.5" text-anchor="middle" dominant-baseline="central" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="-0.5" fill="#3fb950">mojo</text>
+  </g>
+  <rect x="0.6" y="0.6" width="62.8" height="62.8" rx="13.4" fill="none" stroke="#3fb950" stroke-opacity="0.20"></rect>
+</svg>
